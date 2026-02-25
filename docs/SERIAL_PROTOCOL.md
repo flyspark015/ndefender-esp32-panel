@@ -7,7 +7,7 @@ Default baud: `115200` (configurable in `esp32_firmware/src/esp32.ino`).
 
 Key rules:
 - Valid JSON per line, terminated by `\n`.
-- `timestamp_ms` is integer milliseconds since boot.
+- `timestamp_ms` is integer milliseconds since boot (uptime-based).
 - `freq_hz` is always in Hertz.
 - Every command returns a `command_ack`.
 
@@ -18,7 +18,7 @@ Key rules:
 
 ## Common Fields
 - `type`: message type (`telemetry`, `command_ack`, `log_event`)
-- `timestamp_ms`: integer milliseconds since boot
+- `timestamp_ms`: integer milliseconds since boot (uptime). The backend converts to epoch ms and preserves uptime in `last_seen_uptime_ms`.
 
 ## ESP32 → Pi Messages
 

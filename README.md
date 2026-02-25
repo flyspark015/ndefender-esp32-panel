@@ -37,7 +37,7 @@ Full pin documentation: `docs/HARDWARE_PINS.md`
 - **Format**: JSON per line, newline-delimited
 - **Commands**: `SET_VRX_FREQ`, `START_SCAN`, `STOP_SCAN`, `LOCK_STRONGEST`, `VIDEO_SELECT`, `SET_LEDS`, `GET_STATUS`
 - **ACK**: Every command returns `command_ack`
-- **Telemetry**: `telemetry` message with `vrx`, `video`, `led`, `sys`
+- **Telemetry**: `telemetry` message with `vrx`, `video`, `led`, `sys` (timestamps are uptime-based)
 
 Full reference: `docs/SERIAL_PROTOCOL.md`
 
@@ -92,4 +92,3 @@ See `docs/FLASH_REPLACEMENT.md`.
 - Video switch control (`VIDEO_SELECT`)
 - LED control (`SET_LEDS`)
 - OLED debug display (mode, VRX, link stats, last command)
-
