@@ -89,9 +89,27 @@ If `vrx_id` is omitted, all VRXs are locked to their strongest.
 {"id":"6","cmd":"SET_LEDS","args":{"r":1,"y":0,"g":1}}
 ```
 
+### SET_BUZZER (unsupported)
+```json
+{"id":"7","cmd":"SET_BUZZER","args":{"mode":"beep","duration_ms":200}}
+```
+Returns `ok=false` with `err="unsupported"` on current hardware.
+
+### SIMULATE_BUTTON (unsupported)
+```json
+{"id":"8","cmd":"SIMULATE_BUTTON","args":{"button":"mute","action":"press"}}
+```
+Returns `ok=false` with `err="unsupported"` on current hardware.
+
+### SET_CONFIG (no-op)
+```json
+{"id":"9","cmd":"SET_CONFIG","args":{"config":{}}}
+```
+Accepted and acknowledged; configuration persistence is not implemented.
+
 ### GET_STATUS
 ```json
-{"id":"7","cmd":"GET_STATUS","args":{}}
+{"id":"10","cmd":"GET_STATUS","args":{}}
 ```
 
 ## Error Codes (`err` field)

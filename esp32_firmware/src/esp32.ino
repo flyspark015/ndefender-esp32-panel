@@ -601,6 +601,18 @@ static void dispatchCommand(const char *id, const char *cmd, const char *line) {
     sendCommandAck(id, cmd, true, "");
     return;
   }
+  if (strcmp(cmd, "SET_BUZZER") == 0) {
+    sendCommandAck(id, cmd, false, "unsupported");
+    return;
+  }
+  if (strcmp(cmd, "SIMULATE_BUTTON") == 0) {
+    sendCommandAck(id, cmd, false, "unsupported");
+    return;
+  }
+  if (strcmp(cmd, "SET_CONFIG") == 0) {
+    sendCommandAck(id, cmd, true, "");
+    return;
+  }
   if (strcmp(cmd, "SET_VRX_FREQ") == 0) {
     int vrx_id = 0;
     int64_t freq_hz = 0;
