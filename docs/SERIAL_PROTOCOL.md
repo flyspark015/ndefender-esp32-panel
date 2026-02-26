@@ -10,6 +10,7 @@ Key rules:
 - `timestamp_ms` is integer milliseconds since boot.
 - `freq_hz` is always in Hertz.
 - Every command returns a `command_ack`.
+- The `id` in commands/acks should match the REST `command_id` so the aggregator can correlate `COMMAND_ACK`.
 
 ## Framing & Parsing
 - Byte-by-byte serial parsing
